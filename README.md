@@ -6,8 +6,7 @@ This appears to be related to how LSPDFR handles backup officers. Normally, when
 
 ## How It Was Fixed
 
-The solution is relatively simple: retrieve the partner's ped and clear its `LastVehicle` reference, preventing the partner from treating the player's vehicle as its own.
-
+The fix is relatively simple. It basically uses `ClearLastVehicle` on the partner's ped during a pursuit. Feel free to check the source code for more details.
 
 Feel free to modify, improve, or contribute to the code. :)
 
