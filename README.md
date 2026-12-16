@@ -2,8 +2,6 @@
 
 When your partner arrests a suspect during a pursuit, you may become unable to enter your own police vehicle.
 
-This appears to be related to how LSPDFR handles backup officers. Normally, when a backup officer arrests a suspect, they escort the suspect to their police vehicle. The same behavior appears to affect the partner, preventing the player from entering their own vehicle.
-
 ## How It Was Fixed
 
 The fix is relatively simple. It basically uses `ClearLastVehicle` on the partner's ped during a pursuit. Feel free to check the source code for more details.
