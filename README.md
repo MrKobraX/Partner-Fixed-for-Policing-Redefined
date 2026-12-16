@@ -6,8 +6,6 @@ When your partner arrests a suspect during a pursuit, you may become unable to e
 
 The fix is relatively simple. It basically uses `ClearLastVehicle` on the partner's ped during a pursuit. Feel free to check the source code for more details.
 
-Feel free to modify, improve, or contribute to the code. :)
-
 ## Credits
 
 - **Code Research & Development:** Mr.KobraX (No AI used)
