@@ -10,3 +10,8 @@ The solution is relatively simple: retrieve the partner's ped and clear its `Las
 
 
 Feel free to modify, improve, or contribute to the code. :)
+
+## Credits
+
+- **Code Research & Development:** Mr.KobraX (No AI used)
+- **Policing Redefined:** PR Team
