@@ -8,6 +8,5 @@ This appears to be related to how LSPDFR handles backup officers. Normally, when
 
 The solution is relatively simple: retrieve the partner's ped and clear its `LastVehicle` reference, preventing the partner from treating the player's vehicle as its own.
 
-## Development
 
-The plugin's code was entirely written by hand without AI assistance. All logic was independently researched using NativeDB and the LSPDFR API.
+Feel free to modify, improve, or contribute to the code. :)
